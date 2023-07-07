@@ -11,5 +11,6 @@ Running our first pipeline:
 
 
 
+<img width="1091" alt="sweva-editor-old" src="https://github.com/rwth-acis/SWeVA-Editor-Page/assets/50700583/297d9349-8e3c-4e42-a24b-538d83b0ea5f">
 
 Author: Ines Fourati
