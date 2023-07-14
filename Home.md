@@ -18,7 +18,13 @@ In the SWeVA editor, you can build a new pipeline using the modules catalog, acc
 And you can execute the pipeline by clicking on the orange button.
 
 This video showcases the local execution of a SWeVA pipeline.
-[video 1 here]
 
-This video showcases an offloading scenario.
-[video 2 here]
+https://github.com/rwth-acis/SWeVA-Editor-Page/assets/50700583/bde3abac-fba6-480f-a8d9-6e5abf1d1f64
+
+
+
+This video showcases an offloading scenario with an IoT device (on the left) and a stronger device (on the right).
+
+https://github.com/rwth-acis/SWeVA-Editor-Page/assets/50700583/682d8492-7e47-490b-9ece-53545d1eed11
+
+
